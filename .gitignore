@@ -1,0 +1,6 @@
+.DS_Store
+.aws/
+.agents/
+.codex/
+.env
+.env.*
